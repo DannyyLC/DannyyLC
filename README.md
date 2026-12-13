@@ -71,6 +71,12 @@ My focus is on LLM-based systems that run in production: multi-agent engines, RA
 
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DannyyLC/DannyyLC/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DannyyLC/DannyyLC/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/DannyyLC/DannyyLC/output/github-snake.svg" />
+</picture>
+
 <div align="center">
 
 Open to remote or hybrid roles in Backend, Full Stack, DevOps and AI engineering.
